@@ -1,0 +1,45 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Coverage and build output
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Generated steganography output
+stego.png
+stego_*.png
+*_comparison.png
+*_metrics.json
+recovered/
+extracted/
+output/
+outputs/
+
+# Common secret-file names
+secret.txt
+secret.pdf
+secret.doc
+secret.docx
+secret.png
+secret.jpg
+secret.jpeg
