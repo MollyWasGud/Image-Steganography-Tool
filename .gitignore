@@ -25,15 +25,24 @@ dist/
 Thumbs.db
 Desktop.ini
 
-# Generated steganography output
+# Generated steganography and analysis output
 stego.png
 stego_*.png
+comparison.png
+metrics.json
 *_comparison.png
 *_metrics.json
+results.csv
+summary.json
+analysis_summary.md
+analysis.zip
+/analysis/
 recovered/
 extracted/
 output/
 outputs/
+/Testing Image/
+/Testing Image.zip
 
 # Common secret-file names
 secret.txt

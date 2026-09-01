@@ -11,9 +11,12 @@ from .core import (
     inspect_stego,
     max_payload_bytes,
 )
+from .batch import BatchAnalysisResult, BatchItemResult, save_batch_analysis
 
 __all__ = [
     "ALLOWED_EXTENSIONS",
+    "BatchAnalysisResult",
+    "BatchItemResult",
     "CapacityError",
     "CorruptPayloadError",
     "InvalidStegoImageError",
@@ -22,5 +25,5 @@ __all__ = [
     "extract_file",
     "inspect_stego",
     "max_payload_bytes",
+    "save_batch_analysis",
 ]
-
